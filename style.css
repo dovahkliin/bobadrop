@@ -1,14 +1,31 @@
 h1 {
     color: 
     rgb(94, 161, 250);
+    text-align: center;
+    font-size: 45px;
 }
 
 li {
     background-color: darkorchid;
+     padding: 20px;
+    margin: 15px;
+
+    border-radius: 15px;
+   color: white;
+
+    font-size: 22px;
 }
 body{
-    background-color: rgb(250, 232, 232);
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 210, 210);
 }
-h1{ 
+h2{
     text-align: center;
+font-size: 30px;
+ color: rgb(94, 150, 248) 
 }
+ul{
+    padding: 20px;
+    font-size: 60px;
+}
+
