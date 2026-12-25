@@ -1,23 +1,36 @@
-h1 {
-    color: 
-    rgb(94, 161, 250);
+.title h1 {
+    color: rgb(94, 161, 250);
     text-align: center;
     font-size: 45px;
 }
-
+.title{
+    font-family: 'Comic sans MS', serif;
+    display: flex;
+    width:50%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
 li {
-    background-color: darkorchid;
-     padding: 20px;
-    margin: 15px;
-
+    background: linear-gradient(135deg, #9932cc, #6a0dad); /* красивый градиент вместо плоского цвета */
+    color: white;
+    padding: 20px 25px;
+    margin-bottom: 18px;
     border-radius: 15px;
-   color: white;
-
     font-size: 22px;
+    text-align: center;    
+    box-shadow: 0 6px 15px rgba(67, 67, 67, 0.67); 
+    transition: transform 0.2s ease, box-shadow 0.2s ease-in-out;
+}
+li:hover{
+    transform: translateX(15px) ;
+    box-shadow: 0 10px 20px rgba(106, 13, 173, 0.4);
 }
 body{
     font-family: Arial, sans-serif;
     background-color: rgb(255, 210, 210);
+    font-family: 'Trebuchet MS', sans-serif;
 }
 h2{
     text-align: center;
@@ -25,7 +38,23 @@ font-size: 30px;
  color: rgb(94, 150, 248) 
 }
 ul{
-    padding: 20px;
-    font-size: 60px;
+    list-style: none;
+    padding: 0;            
+    width: 60%;           
+    margin: 20px auto;
 }
 
+img{
+    width: 60%;
+    display: block;
+    margin: 0 auto
+}
+
+#text {
+    color:rgb(94, 150, 248) ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
